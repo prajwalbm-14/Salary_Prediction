@@ -9,7 +9,7 @@ This project aims to predict salaries based on various factors, such as age, gen
 We checked for missing values in the dataset and removed rows with missing data, ensuring a clean dataset for modeling.
 
 ## Data Visualization
-
+In the Data Visualization we applied 4 plots
 
 ### Top 10 Highest Earning Professions
 ![Gender Distribution](images/Top10.png)
